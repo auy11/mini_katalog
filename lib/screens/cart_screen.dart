@@ -82,7 +82,7 @@ class _CartScreenState extends State<CartScreen> {
                             child: SizedBox(
                               width: 56,
                               height: 56,
-                              child: Image.network(
+                              child: Image.asset(
                                 item.product.imageUrl,
                                 fit: BoxFit.contain,
                                 errorBuilder: (_, __, ___) =>
