@@ -135,6 +135,15 @@ CartItem({ Product product, int quantity })  // quantity varsayılan: 1
 - ✅ Arama ve filtreleme mantığı  
 
 ---
+Screenshots of the program
+
+
+<img width="492" height="1014" alt="Screenshot3" src="https://github.com/user-attachments/assets/ff6cffb6-44d4-4b70-b41e-eb285328ba31" />
+<img width="470" height="1028" alt="Screenshot2" src="https://github.com/user-attachments/assets/6505f27a-31d0-4015-b7b8-243232285cab" />
+<img width="471" height="1024" alt="Screenshot1" src="https://github.com/user-attachments/assets/5ae07b8b-9a9d-4ace-b370-3da32eea7e55" />
+
+
+
 
 ## 👨‍💻 Geliştirici Notu
 
