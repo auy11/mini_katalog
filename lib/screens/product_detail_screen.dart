@@ -96,7 +96,10 @@ class ProductDetailScreen extends StatelessWidget {
                   // Açıklama
                   const Text(
                     'Description',
-                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                    style: TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                   const SizedBox(height: 8),
                   Text(
@@ -111,7 +114,10 @@ class ProductDetailScreen extends StatelessWidget {
                   // Özellikler
                   const Text(
                     'Specifications',
-                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                    style: TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                   const SizedBox(height: 8),
                   ...product.specs.entries.map(

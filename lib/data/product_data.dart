@@ -48,7 +48,7 @@ List<Map<String, dynamic>> productJsonList = [
     'specs': {
       'Pil': '6 saat',
       'Kılıf ile': '30 saat',
-      'Bağlantı': 'Bluetooth 5.3',
+      'Bağlantı': 'Bluetooth 5.3'
     },
   },
   {

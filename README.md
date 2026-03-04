@@ -140,10 +140,3 @@ CartItem({ Product product, int quantity })  // quantity varsayılan: 1
 
 Bu proje **Flutter Günlük Eğitim Programı** kapsamında geliştirilmiştir.  
 Temel Flutter kavramlarını pekiştirmek amacıyla oluşturulmuş bir eğitim projesidir.
-
-
-
-
-
-<img width="513" height="1072" alt="ProjectScreenshot" src="https://github.com/user-attachments/assets/29bbcefe-9ffb-44b7-b147-f1fdbed3d6ef" />
-

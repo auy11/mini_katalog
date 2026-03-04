@@ -25,9 +25,8 @@ class ProductCard extends StatelessWidget {
           children: [
             // Ürün görseli
             ClipRRect(
-              borderRadius: const BorderRadius.vertical(
-                top: Radius.circular(14),
-              ),
+              borderRadius:
+                  const BorderRadius.vertical(top: Radius.circular(14)),
               child: SizedBox(
                 height: 130,
                 width: double.infinity,
@@ -49,7 +48,10 @@ class ProductCard extends StatelessWidget {
                 children: [
                   Text(
                     product.category,
-                    style: const TextStyle(fontSize: 11, color: Colors.grey),
+                    style: const TextStyle(
+                      fontSize: 11,
+                      color: Colors.grey,
+                    ),
                   ),
                   const SizedBox(height: 2),
                   Text(

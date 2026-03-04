@@ -37,9 +37,8 @@ class _HomeScreenState extends State<HomeScreen> {
   void _filterProducts() {
     setState(() {
       _filteredProducts = _allProducts.where((p) {
-        final matchesSearch = p.name.toLowerCase().contains(
-          _searchController.text.toLowerCase(),
-        );
+        final matchesSearch =
+            p.name.toLowerCase().contains(_searchController.text.toLowerCase());
         final matchesCategory =
             _selectedCategory == 'Tümü' || p.category == _selectedCategory;
         return matchesSearch && matchesCategory;
@@ -170,9 +169,8 @@ class _HomeScreenState extends State<HomeScreen> {
                         cat,
                         style: TextStyle(
                           color: isSelected ? Colors.white : Colors.black87,
-                          fontWeight: isSelected
-                              ? FontWeight.bold
-                              : FontWeight.normal,
+                          fontWeight:
+                              isSelected ? FontWeight.bold : FontWeight.normal,
                           fontSize: 13,
                         ),
                       ),
@@ -195,11 +193,11 @@ class _HomeScreenState extends State<HomeScreen> {
                     padding: const EdgeInsets.all(12),
                     gridDelegate:
                         const SliverGridDelegateWithFixedCrossAxisCount(
-                          crossAxisCount: 2,
-                          crossAxisSpacing: 12,
-                          mainAxisSpacing: 12,
-                          childAspectRatio: 0.72,
-                        ),
+                      crossAxisCount: 2,
+                      crossAxisSpacing: 12,
+                      mainAxisSpacing: 12,
+                      childAspectRatio: 0.72,
+                    ),
                     itemCount: _filteredProducts.length,
                     itemBuilder: (context, index) {
                       return ProductCard(

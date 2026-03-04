@@ -40,17 +40,16 @@ class _CartScreenState extends State<CartScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Cart')),
+      appBar: AppBar(
+        title: const Text('Cart'),
+      ),
       body: cartItems.isEmpty
           ? const Center(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Icon(
-                    Icons.shopping_cart_outlined,
-                    size: 80,
-                    color: Colors.grey,
-                  ),
+                  Icon(Icons.shopping_cart_outlined,
+                      size: 80, color: Colors.grey),
                   SizedBox(height: 16),
                   Text(
                     'Your cart is empty',
@@ -175,8 +174,7 @@ class _CartScreenState extends State<CartScreen> {
                             builder: (_) => AlertDialog(
                               title: const Text('Sipariş Tamamlandı!'),
                               content: const Text(
-                                'Siparişiniz başarıyla alındı. Teşekkürler!',
-                              ),
+                                  'Siparişiniz başarıyla alındı. Teşekkürler!'),
                               actions: [
                                 TextButton(
                                   onPressed: () {
@@ -200,9 +198,7 @@ class _CartScreenState extends State<CartScreen> {
                         child: const Text(
                           'Checkout',
                           style: TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.bold,
-                          ),
+                              fontSize: 16, fontWeight: FontWeight.bold),
                         ),
                       ),
                     ],
