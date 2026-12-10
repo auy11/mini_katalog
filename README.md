@@ -149,3 +149,10 @@ Screenshots of the program
 
 Bu proje **Flutter Günlük Eğitim Programı** kapsamında geliştirilmiştir.  
 Temel Flutter kavramlarını pekiştirmek amacıyla oluşturulmuş bir eğitim projesidir.
+
+
+
+
+
+<img width="2604" height="4476" alt="auy11-mini_katalog-diagram" src="https://github.com/user-attachments/assets/fc7ddc41-052b-4db7-901d-499177666109" />
+
